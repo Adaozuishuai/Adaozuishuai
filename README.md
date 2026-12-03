@@ -1,3 +1,3 @@
-# 你好，我是 adao
+# Hi, I'm adao
 
-我是一名自由开发者。
+I'm a freelance developer.
